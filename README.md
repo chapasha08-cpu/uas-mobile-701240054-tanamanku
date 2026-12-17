@@ -40,3 +40,19 @@ File APK akan tersedia melalui GitHub Releases.
 
 ## Video Presentasi
 Link video akan ditambahkan setelah selesai direkam.
+## Penjelasan Fitur
+
+### 1. Data Tanaman
+Digunakan untuk melihat daftar tanaman hias yang tersimpan.
+
+### 2. Tambah Tanaman
+Digunakan untuk memasukkan data tanaman baru.
+
+### 3. Edit Tanaman
+Digunakan untuk memperbarui informasi tanaman.
+
+### 4. Hapus Tanaman
+Digunakan untuk menghapus data tanaman yang sudah tidak diperlukan.
+
+### 5. Perawatan Tanaman
+Digunakan untuk mencatat aktivitas perawatan tanaman.
