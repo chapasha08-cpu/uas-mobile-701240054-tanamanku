@@ -1,17 +1,42 @@
-# tanamanku
+# 🌱 Tanamanku
 
-A new Flutter project.
+**Aplikasi Pencatatan dan Perawatan Tanaman Hias**
 
-## Getting Started
+## Deskripsi
+Tanamanku adalah aplikasi mobile untuk membantu pengguna mencatat data tanaman hias dan mengelola informasi perawatannya. Aplikasi ini dibuat menggunakan Flutter sebagai proyek UAS Pemrograman Mobile.
 
-This project is a starting point for a Flutter application.
+## Identitas Pengembang
+- Nama: Pasha Nurul Ain
+- NIM: 701240054
+- Kelas: 5B
+- Program Studi: Sistem Informasi
 
-A few resources to get you started if this is your first Flutter project:
+## Fitur
+- Menampilkan data tanaman.
+- Menambahkan tanaman.
+- Mengedit data tanaman.
+- Menghapus data tanaman.
+- Mencatat perawatan tanaman.
+- Menyimpan data menggunakan SQLite.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Teknologi
+- Flutter
+- Dart
+- SQLite
+- Provider
+- Material Design 3
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Cara Menjalankan
+1. Clone repository.
+2. Buka folder project di VS Code.
+3. Jalankan `flutter pub get`.
+4. Jalankan `flutter run`.
+
+## Screenshot
+Screenshot aplikasi akan ditambahkan di bagian ini.
+
+## APK
+File APK akan tersedia melalui GitHub Releases.
+
+## Video Presentasi
+Link video akan ditambahkan setelah selesai direkam.
