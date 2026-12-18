@@ -56,3 +56,6 @@ Digunakan untuk menghapus data tanaman yang sudah tidak diperlukan.
 
 ### 5. Perawatan Tanaman
 Digunakan untuk mencatat aktivitas perawatan tanaman.
+
+### 6. Edit Tanaman
+![Edit Tanaman](docs/screenshots/edit-tanaman.webp)
