@@ -59,3 +59,14 @@ Digunakan untuk mencatat aktivitas perawatan tanaman.
 
 ### 6. Edit Tanaman
 ![Edit Tanaman](docs/screenshots/edit-tanaman.webp)
+
+## Informasi Rilis
+
+- Nama aplikasi: Tanamanku
+- Versi: 1.0.0
+- Platform: Android
+- Format: APK
+- Ukuran file: 47.64 MB
+- Release: v1.0.0
+
+Aplikasi dapat diunduh melalui halaman GitHub Releases.
