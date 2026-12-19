@@ -25,3 +25,17 @@ Project Tanamanku dibuat menggunakan Flutter dan bahasa pemrograman Dart.
 - Dart
 - SQLite
 - Provider
+## Teknologi Pengembangan
+
+Aplikasi Tanamanku dikembangkan menggunakan beberapa teknologi berikut:
+
+1. Flutter sebagai framework pembuatan aplikasi.
+2. Dart sebagai bahasa pemrograman.
+3. SQLite sebagai database lokal.
+4. Provider untuk pengelolaan state aplikasi.
+5. Visual Studio Code sebagai editor kode.
+6. Git dan GitHub untuk pengelolaan source code.
+
+## Platform
+
+Aplikasi Tanamanku dibuat untuk perangkat Android dan tersedia dalam bentuk APK release.
